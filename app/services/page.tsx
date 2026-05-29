@@ -79,7 +79,7 @@ const offers = [
     includesHeader: "Tout le Recommandée, plus :",
     items: [
       {
-        title: "2 vidéos longues format par mois",
+        title: "2 vidéos long format par mois",
         detail: "double la cadence sans doubler ton temps",
       },
       {
